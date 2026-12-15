@@ -1,0 +1,22 @@
+
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+### IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+### IDE - Eclipse / STS
+.classpath
+.project
+.settings/
+
+### VS Code
+.vscode/
+
+### OS generated files
+.DS_Store
+Thumbs.db
