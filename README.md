@@ -1,4 +1,3 @@
-
 # Java Backtracking Catalan Paths
 
 Java implementation of Catalan paths using recursion and backtracking.
@@ -101,4 +100,3 @@ java -cp target/classes com.icemelid.catalanpaths.Main
 
 ---
 
-**Author:** [icemelid](https://github.com/icemelid)
