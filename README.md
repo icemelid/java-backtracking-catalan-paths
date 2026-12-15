@@ -2,13 +2,11 @@
 
 Java implementation of Catalan paths using recursion and backtracking.
 
-This project explores algorithmic problem-solving through constrained
-grid path generation, recursive exploration and backtracking.
+This project explores algorithmic problem-solving through constrained grid path generation, recursive exploration and backtracking.
 
 ## Overview
 
-Given an n × n grid, generate all valid paths from the top-left
-corner to the bottom-right corner.
+Given an `n × n` grid, generate all valid paths from the top-left corner to the bottom-right corner.
 
 The allowed movements are:
 
@@ -17,9 +15,8 @@ The allowed movements are:
 
 A valid path must satisfy the following constraints:
 
-- Exactly n right movements and n down movements.
-- At every point in the path, the number of down movements
-  cannot exceed the number of right movements.
+- Exactly `n` right movements and `n` down movements.
+- At every point in the path, the number of down movements cannot exceed the number of right movements.
 - The path must reach the destination.
 
 ## Mathematical Background
@@ -28,7 +25,9 @@ The number of valid paths corresponds to the Catalan numbers.
 
 The nth Catalan number is:
 
-C(n) = (1 / (n + 1)) * binomial(2n, n)
+\[
+C_n = \frac{1}{n+1}\binom{2n}{n}
+\]
 
 For example:
 
@@ -100,3 +99,4 @@ java -cp target/classes com.icemelid.catalanpaths.Main
 
 ---
 
+**Author:** [icemelid](https://github.com/icemelid)
